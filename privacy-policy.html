@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Unpack Privacy Policy</title>
+<style>
+  :root { --ink: #1B2A33; --muted: #5B6670; --bg: #F6F3EC; --card: #ffffff; --brand: #1B3B4B; --ochre: #E5A95E; --line: #E2DCCD; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #F0EBDD; --muted: #B7B2A5; --bg: #122733; --card: #1B3B4B; --brand: #E5A95E; --line: #2D4F61; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  header { background: linear-gradient(135deg, #1B3B4B 0%, #122733 55%, #1B3B4B 100%); color: #fff; padding: 32px 20px 28px; }
+  header .wrap, main { max-width: 760px; margin: 0 auto; }
+  header h1 { margin: 0 0 6px; font-size: 1.7rem; line-height: 1.25; }
+  header p { margin: 2px 0; color: var(--ochre); font-size: 0.95rem; }
+  main { padding: 8px 20px 48px; }
+  .summary { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: 12px; padding: 4px 20px; margin: 24px 0; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--brand); }
+  ul { padding-left: 1.25rem; }
+  li { margin: 6px 0; }
+  code { font-size: 0.88em; background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; word-break: break-all; }
+  footer { border-top: 1px solid var(--line); margin-top: 40px; padding-top: 16px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Unpack Privacy Policy</h1>
+    <p>Effective date: 7 December 2026</p>
+    <p>Developer: LogicMonk &middot; Contact: mr.swapnilgupta@gmail.com</p>
+  </div>
+</header>
+<main>
+<p>Unpack is an Android app that helps you compare renovation contractor quotations (two to six at a time). This policy explains what the app does with the information you give it. In short: your quotes and documents stay on your phone and are never sent to us or to anyone else. The only data that leaves the device is limited diagnostic information sent to Google by Google Play services when the app reads text from a photo or scan (see section 8).</p>
+
+<section class="summary" aria-labelledby="s1">
+<h2 id="s1">1. Summary</h2>
+<ul>
+  <li>Unpack processes your quotes and documents entirely on your device. The app itself does not request the Android internet permission, so it cannot send your data over the network.</li>
+  <li>Reading text from photos and scans uses Google&rsquo;s ML Kit through Google Play services, on your device. Your images and their text are not uploaded. Google Play services sends Google limited diagnostic and usage information about the feature (section 8).</li>
+  <li>There is no account, sign-in, advertising or cloud AI. Optional one-time purchases (60-Day Pass, Lifetime Pro) are processed by Google Play; the app keeps only your purchase status on the device (section 8).</li>
+  <li>We (the developer) never receive your quotes, documents, reports or any other information from the app.</li>
+</ul>
+</section>
+
+<h2>2. Information the app handles</h2>
+<p>Unpack only handles information that you choose to put into it:</p>
+<ul>
+  <li><strong>Documents you import.</strong> When you tap &ldquo;Import file&rdquo;, Android&rsquo;s system file picker gives the app access only to the files you select. Supported files are PDF (with selectable text or scanned), photos (JPEG, PNG, WebP, HEIC), Excel (.xlsx), OpenDocument spreadsheets (.ods), Word (.docx), CSV and TSV, HTML, saved emails (.eml), Markdown, plain text and JSON, up to 10&nbsp;MB each.</li>
+  <li><strong>Files shared or opened from other apps.</strong> When you share a file or text to Unpack, or open a file with it, the app receives access to only that item.</li>
+  <li><strong>Scans you take.</strong> When you tap &ldquo;Scan&rdquo;, Google&rsquo;s document scanner (part of Google Play services) opens the camera and returns the page images to Unpack. Unpack itself does not hold the camera permission.</li>
+  <li><strong>Text you paste or type.</strong> Contractor names, item descriptions, quantities, units, specifications, prices (in INR) and whether an item is included.</li>
+  <li><strong>Comparison exports you create.</strong> When you tap &ldquo;Export &amp; share&rdquo;, the app creates the file you choose from the quotes currently in the app: a PDF report, an Excel workbook (.xlsx), a CSV file, a Verdict image (.png) or an Unpack backup (.unpack.json) of the whole comparison.</li>
+  <li><strong>Backup files you open.</strong> If you open an Unpack backup file in the app, you are asked to confirm before it replaces your current quotes.</li>
+  <li><strong>Reminders you set.</strong> If you set a quote&rsquo;s valid-until date, or tap &ldquo;Remind me in 2 days&rdquo;, the app schedules a reminder notification. If you have a 60-Day Pass, it also schedules a heads-up before the Pass ends (shown only if notifications are allowed; section 7).</li>
+</ul>
+<p>To read a document safely, the app first copies it into its private cache, reads it, and then deletes the copy. Scanned page images are deleted the same way once they are read or discarded. The original files are not changed.</p>
+<p>The app does not collect your name, phone number, email address, contacts, location or advertising ID.</p>
+
+<h2>3. How the information is used</h2>
+<p>The information is used only on your device to:</p>
+<ul>
+  <li>extract line items from your imported files, scans, photos or pasted text (text in photos and scanned PDFs is recognized on your device with Google ML Kit);</li>
+  <li>match items between your quotes (two to six) and flag missing items, excluded items, missing prices and different specifications, quantities or units, and let you link items yourself;</li>
+  <li>keep revisions of a quote (for example v1 to v2) and show what changed;</li>
+  <li>apply the tax and terms you enter, and show the entered totals, totals for the scope all quotes have in common, and the differences between them;</li>
+  <li>create the export you ask to share; and</li>
+  <li>show reminder notifications you asked for.</li>
+</ul>
+<p>All of this processing happens on your phone. Your documents and quote data are not sent to a server, and no cloud or AI service is used.</p>
+
+<h2>4. Storage on your device</h2>
+<ul>
+  <li><strong>Quote items.</strong> The items extracted from your files, scans, pasted text or manual entries are saved, with your quotes&rsquo; revisions, tax and terms, valid-until dates and item links, in a database in the app&rsquo;s private storage on your device so your comparison is still there when you reopen the app. App settings (such as the privacy screen switch), the purchase status below and the free photo/scan count are kept in the app&rsquo;s private settings storage; if you choose an app language on Android 8 to 12, that choice is too. Other apps cannot read this storage.</li>
+  <li><strong>Temporary import copies.</strong> Files being imported are copied into the app&rsquo;s private cache and deleted when the import finishes, fails or is cancelled. Copies left behind by an interrupted import are deleted the next time the app starts.</li>
+  <li><strong>Generated exports.</strong> PDF, Excel, CSV, Verdict image and backup files are written to the app&rsquo;s private cache folder so they can be shared. Each time you export, the app first deletes older exports. They are also deleted when you tap &ldquo;Start a new comparison&rdquo;. Android may also clear the cache on its own when the device is low on storage.</li>
+  <li><strong>Sample comparison.</strong> The built-in, clearly labelled sample is part of the app. Changes you make while viewing the sample are not saved and do not overwrite your own quotes.</li>
+  <li><strong>Purchase status.</strong> If you buy the 60-Day Pass or Lifetime Pro, the app stores on your device only what it needs to keep Pro working offline: whether Pro is active, when a Pass ends, the Google Play purchase token, and a time marker that stops the phone clock being wound back. It also counts the free photo/scan imports used.</li>
+  <li><strong>Scheduled reminders.</strong> Reminders are scheduled with Android&rsquo;s WorkManager on your device and contain only internal quote identifiers and dates. They are cancelled when you remove the quote, change its date or tap &ldquo;Start a new comparison&rdquo;.</li>
+  <li><strong>No backup or device transfer.</strong> Android cloud backup and device-to-device transfer are disabled for Unpack, so your quote data is not copied to Google Drive or to a new phone.</li>
+</ul>
+
+<h2>5. Retention and deletion</h2>
+<p>Your quote items stay on your device until you delete them. You can delete them at any time by:</p>
+<ul>
+  <li>tapping <strong>Start a new comparison</strong> in the app (replaces your saved quotes and their revision history with a blank comparison, cancels their reminders and deletes generated exports);</li>
+  <li>clearing the app&rsquo;s storage in Android Settings (usually Settings &gt; Apps &gt; Unpack &gt; Storage &gt; Clear storage; the path varies by device); or</li>
+  <li>uninstalling the app.</li>
+</ul>
+<p>Because we never receive your data, there is nothing for us to delete on our side, and we cannot recover data you have deleted.</p>
+
+<h2>6. Sharing</h2>
+<p>Unpack does not share any data with us or with third parties. Diagnostic information that Google Play services sends to Google for ML Kit is described in section 8. A report leaves the app only when you tap &ldquo;Export &amp; share&rdquo;, choose a format and pick a destination in Android&rsquo;s share sheet (for example, a messaging or email app). The file is then sent only to the app you choose, and its handling is governed by that app&rsquo;s own privacy policy. Files you share may include contractor names, items, prices, tax and terms you entered; an Unpack backup contains the whole comparison.</p>
+
+<h2>7. Permissions</h2>
+<p>The only runtime permission Unpack requests is <strong>notifications</strong> (Android 13 and later), and only at the moment you set a reminder, never at launch. It does <strong>not</strong> request internet, storage, camera, microphone, location or contacts permissions.</p>
+<ul>
+  <li>Importing a file uses Android&rsquo;s system file picker, which grants access only to the files you select.</li>
+  <li>Scanning uses Google&rsquo;s document scanner in Google Play services, which handles the camera itself; Unpack never gets camera access.</li>
+  <li>Sharing an export uses Android&rsquo;s share sheet with a temporary, read-only link to that one file.</li>
+  <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>) let the app show the reminders you set: quote expiry, a follow-up nudge and a heads-up before a 60-Day Pass ends. If you decline, everything else works. On the lock screen the notification shows only a generic line, not vendor names or amounts.</li>
+</ul>
+<p>The app&rsquo;s manifest also lists these normal permissions, which Android grants without asking you and which do not give access to your data: <code>RECEIVE_BOOT_COMPLETED</code> (lets reminders you already set survive a phone restart), <code>WAKE_LOCK</code> (lets a reminder finish running while the phone is asleep; both are added by the AndroidX WorkManager library) and <code>com.android.vending.BILLING</code> (talk to Google Play for purchases, section 8). It also has one signature-level permission (<code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>) added automatically by the AndroidX library, which is internal to the app.</p>
+
+<h2>8. Third-party services</h2>
+<p>The app includes no third-party analytics, advertising or crash-reporting SDKs. It uses open-source libraries (AndroidX and PdfBox-Android, a port of Apache PDFBox) that run on your device and do not send data anywhere.</p>
+<p>To read text from photos and scanned PDFs, and to scan documents, the app uses <strong>Google ML Kit</strong> (Text Recognition and Document Scanner) provided through <strong>Google Play services</strong>. Recognition runs on your device: your images and the text in them are not uploaded. According to Google&rsquo;s <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>, ML Kit collects device and app information, device and per-installation identifiers, performance metrics, API configuration and error codes for diagnostics and usage analytics. This data is encrypted in transit and is not shared with third parties. Google processes it under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; we do not receive it.</p>
+<p><strong>Google Play Billing.</strong> The 60-Day Pass and Lifetime Pro are bought through Google Play using the <a href="https://developer.android.com/google/play/billing">Google Play Billing Library</a>. Google Play handles the whole payment (card, UPI, Play balance and other methods) under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the Google Play Terms of Service; Unpack never sees your payment details. The app asks Google Play, on your device, which of its products your Google account owns, and keeps the result locally as described in section 4. There is no Unpack account and no Unpack server: we do not receive your purchase status or token. Purchases are restored on another phone by signing in to the same Google account. The app&rsquo;s manifest gains the <code>com.android.vending.BILLING</code> permission, which only lets the app talk to Google Play&rsquo;s billing service.</p>
+
+<p><strong>Google Play In-App Review.</strong> After you have shared a couple of exports, the app may ask Google Play, once, to show its rating sheet. Google Play shows and submits any rating or review under your Google account and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; the app does not learn whether or how you rated it.</p>
+
+<p>Google Play and the Android operating system may collect information (for example, app installs or crash diagnostics you have agreed to share with Google) under Google&rsquo;s own privacy policy. We do not control that collection.</p>
+
+<h2>9. Security</h2>
+<p>Your quote data is kept in the app&rsquo;s private storage, which Android isolates from other apps. Because the app has no internet access, your quotes and documents are not transmitted over any network by the app. Anyone who can unlock your phone can open the app and see your saved quotes, so protect your device with a screen lock.</p>
+
+<h2>10. Children</h2>
+<p>Unpack is designed for adults comparing home-renovation quotations. It is not directed at children, and it does not knowingly collect any personal information from anyone, including children.</p>
+
+<h2>11. Not financial or legal advice</h2>
+<p>Unpack shows the items and totals you entered. It does not say which quote is better, and it does not provide financial, legal or professional advice. Please review imported items, prices, taxes and scope yourself before making decisions.</p>
+
+<h2>12. Changes to this policy</h2>
+<p>If we change how the app handles information (for example, if a future version adds new features), we will update this policy and its effective date before that version is released, and we will update the app&rsquo;s Google Play data safety information to match.</p>
+
+<h2>13. Contact</h2>
+<p>Questions about this policy or the app&rsquo;s privacy practices: mr.swapnilgupta@gmail.com</p>
+
+<footer>LogicMonk &middot; <a href="https://swapnilgupta.github.io/unpack-app/">swapnilgupta.github.io/unpack-app</a></footer>
+</main>
+</body>
+</html>
